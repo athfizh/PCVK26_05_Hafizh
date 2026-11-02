@@ -105,30 +105,7 @@ PCVK26_05_Hafizh/
 | 7 | Segmentasi Citra | [📁 Modul 7](./Modul%207) | Selesai |
 | 8 | *Tidak ada tugas praktikum* | — | — |
 | 9 | Morfologi Citra (Erosi, Dilasi, Opening, Closing, Top-Hat, Black-Hat, Skeleton, Thinning) | [📁 Modul 9](./Modul%209) | Selesai |
-
----
-
-## 🧪 Ringkasan Modul 9 — Morfologi
-
-Praktikum terakhir menguji operasi morfologi secara manual (tanpa library) dan membandingkannya dengan OpenCV:
-
-| Langkah | Materi | Pembanding |
-|:--:|--------|-----------|
-| 3 | Dilasi manual SED square 5×5 | Hasil = `cv2.dilate` (selisih 0 di bagian dalam) |
-| 4 | Dilasi `cv2.dilate` square 3×3 | — |
-| 5 | Erosi manual SE square 5×5 | Hasil = `cv2.erode` (selisih 0 di bagian dalam) |
-| 6 | Erosi `cv2.erode` square 5×5 | — |
-| 7 | Opening manual & `cv2.morphologyEx` square 3×3 | Manual vs Library |
-| 8 | Closing manual & `cv2.morphologyEx` square 3×3 | Manual vs Library |
-| 9 | Dilasi SED cross 3×3 dan 5×5 | — |
-| 10 | Dilasi SED circular 3×3 dan 5×5 | — |
-| 11 | Erosi SE rectangle 3×5 dan 5×7 | — |
-| 12 | Erosi SE line vertikal 3 dan 5 | — |
-| 13 | Transformasi Top-Hat SE 3×3 | Citra kitten + Plat Nomor |
-| 14 | Transformasi Black-Hat | Citra kitten + Plat Nomor |
-| 15 | Skeleton citra biner (`threshold_triangle`) | Citra lily + Plat Nomor |
-| 16 | Skeleton citra inversi (`img < threshold`) | Dibandingkan Langkah 15 |
-| 17 | Thinning (`morphology.thin`) | Dibandingkan `skeletonize` |
+| 10 | Dasar-Dasar Deteksi Obyek | [📁 Modul 10](./Modul%210) | Selesai |
 
 ---
 
