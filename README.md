@@ -105,7 +105,7 @@ PCVK26_05_Hafizh/
 | 7 | Segmentasi Citra | [📁 Modul 7](./Modul%207) | Selesai |
 | 8 | *Tidak ada tugas praktikum* | — | — |
 | 9 | Morfologi Citra (Erosi, Dilasi, Opening, Closing, Top-Hat, Black-Hat, Skeleton, Thinning) | [📁 Modul 9](./Modul%209) | Selesai |
-| 10 | Dasar-Dasar Deteksi Obyek | [📁 Modul 10](./Modul%210) | Selesai |
+| 10 | Dasar-Dasar Deteksi Obyek | [📁 Modul 10](./Modul%2010) | Selesai |
 
 ---
 
