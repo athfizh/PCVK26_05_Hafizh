@@ -1,170 +1,79 @@
-<div align="center">
+# Pengolahan Citra & Visi Komputer (PCVK)
 
-```
-██████╗  ██████╗ ██╗   ██╗██╗  ██╗
-██╔══██╗██╔════╝ ██║   ██║██║ ██╔╝
-██████╔╝██║      ██║   ██║█████╔╝ 
-██╔═══╝ ██║      ╚██╗ ██╔╝██╔═██╗ 
-██║     ╚██████╗  ╚████╔╝ ██║  ██╗
-╚═╝      ╚═════╝   ╚═══╝  ╚═╝  ╚═╝
-```
-
-# Pengolahan Citra dan Visi Komputer
-
-### *Digital Image Processing & Computer Vision — Course Repository*
-
-<br/>
+**D-IV Teknik Informatika · Politeknik Negeri Malang · Semester 5 (TI-3F)**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
-<br/>
-
-> *"Computer vision is the enterprise of automating and integrating a wide range of processes and representations for vision perception."* — David Marr
-
-<br/>
-
-[![GitHub commits](https://img.shields.io/github/commit-activity/m/athfizh/PCVK26_05_Hafizh?style=flat-square&color=4ade80&label=Commits)](https://github.com/athfizh/PCVK26_05_Hafizh/commits)
-[![GitHub repo size](https://img.shields.io/github/repo-size/athfizh/PCVK26_05_Hafizh?style=flat-square&color=60a5fa&label=Repo%20Size)](https://github.com/athfizh/PCVK26_05_Hafizh)
 [![GitHub last commit](https://img.shields.io/github/last-commit/athfizh/PCVK26_05_Hafizh?style=flat-square&color=f472b6&label=Last%20Update)](https://github.com/athfizh/PCVK26_05_Hafizh)
+[![GitHub repo size](https://img.shields.io/github/repo-size/athfizh/PCVK26_05_Hafizh?style=flat-square&color=60a5fa&label=Repo%20Size)](https://github.com/athfizh/PCVK26_05_Hafizh)
 
-</div>
-
----
-
-## 👤 Identitas Mahasiswa
-
-<table>
-  <tr>
-    <td><b>Nama</b></td>
-    <td>Athaulla Hafizh</td>
-  </tr>
-  <tr>
-    <td><b>Presensi / NIM</b></td>
-    <td>05 / 244107020030</td>
-  </tr>
-  <tr>
-    <td><b>Kelas</b></td>
-    <td><a>TI-3F</a></td>
-  </tr>
-  <tr>
-    <td><b>Mata Kuliah</b></td>
-    <td>Pengolahan Citra dan Visi Komputer (PCVK)</td>
-  </tr>
-  <tr>
-    <td><b>Program Studi</b></td>
-    <td>D-IV Teknik Informatika</td>
-  </tr>
-  <tr>
-    <td><b>Jurusan</b></td>
-    <td>Teknologi Informasi — Politeknik Negeri Malang</td>
-  </tr>
-</table>
+Repository praktikum mata kuliah **Pengolahan Citra dan Visi Komputer (PCVK)**. Berisi implementasi manipulasi matriks citra, transformasi ruang warna, *histogram equalization*, *spatial filtering*, segmentasi, morfologi matematis, hingga dasar deteksi objek menggunakan **OpenCV** dan **NumPy**.
 
 ---
 
-## 📂 Struktur Repository
+## Struktur Repository
 
 ```text
 PCVK26_05_Hafizh/
-│
-├── 📁 Modul 1/                        
-├── 📁 Modul 2/
-│   └── P2_TugasPraktikum_05.ipynb                        
-├── 📁 Modul 3/
-│   └── P3_TugasPraktikum_05.ipynb                         
-├── 📁 Modul 5/
-│   └── P5_TugasPraktikum_05.ipynb                         
-├── 📁 Modul 6/
-│   └── P6_TugasPraktikum_05.ipynb                         
-├── 📁 Modul 7/
-│   └── P7_TugasPraktikum_05.ipynb                         
-├── 📁 Modul 9/
-│   └── P9_TugasPraktikum_05.ipynb                         
-│
+├── Modul 1/     # Pengantar Citra Digital
+├── Modul 2/     # Representasi & Karakteristik Citra
+├── Modul 3/     # Operasi Citra Sederhana
+├── Modul 5/     # Histogram & Dithering
+├── Modul 6/     # Spasial Filter (Smoothing & Sharpening)
+├── Modul 7/     # Segmentasi Citra
+├── Modul 9/     # Morfologi Citra
+├── Modul 10/    # Dasar-Dasar Deteksi Objek
 └── README.md
-
 ```
 
-> Catatan: Modul 4 dan Modul 8 tidak berisi tugas praktikum (tidak ada direktori), sehingga tidak dicantumkan.
+> Modul 4 dan Modul 8 tidak memiliki tugas praktikum pada perkuliahan ini sehingga tidak memiliki direktori terpisah.
 
 ---
 
-## 📋 Daftar Modul Praktikum
+## Daftar Modul
 
-| No | Topik Praktikum | Direktori | Status |
-|:--:|----------------|:---------:|:------:|
-| 1 | Pengantar Citra Digital: Representasi & Library Dasar | [📁 Modul 1](./Modul%201) | Selesai |
-| 2 | Representasi dan Karakteristik Citra Digital | [📁 Modul 2](./Modul%202) | Selesai |
-| 3 | Operasi Citra Sederhana | [📁 Modul 3](./Modul%203) | Selesai |
-| 4 | *Tidak ada tugas praktikum* | — | — |
-| 5 | Histogram, Histogram Equalization, dan Dithering | [📁 Modul 5](./Modul%205) | Selesai |
-| 6 | Spasial Filter (Smoothing & Sharpening) | [📁 Modul 6](./Modul%206) | Selesai |
-| 7 | Segmentasi Citra | [📁 Modul 7](./Modul%207) | Selesai |
-| 8 | *Tidak ada tugas praktikum* | — | — |
-| 9 | Morfologi Citra (Erosi, Dilasi, Opening, Closing, Top-Hat, Black-Hat, Skeleton, Thinning) | [📁 Modul 9](./Modul%209) | Selesai |
-| 10 | Dasar-Dasar Deteksi Obyek | [📁 Modul 10](./Modul%2010) | Selesai |
+| Modul | Topik Praktikum | Direktori | Status |
+|---|---|---|---|
+| Modul 1 | Pengantar Citra Digital: Representasi & Library Dasar | [Modul 1](./Modul%201) | Selesai |
+| Modul 2 | Representasi dan Karakteristik Citra Digital | [Modul 2](./Modul%202) | Selesai |
+| Modul 3 | Operasi Citra Sederhana | [Modul 3](./Modul%203) | Selesai |
+| Modul 5 | Histogram, Histogram Equalization, dan Dithering | [Modul 5](./Modul%205) | Selesai |
+| Modul 6 | Spasial Filter (Smoothing & Sharpening) | [Modul 6](./Modul%206) | Selesai |
+| Modul 7 | Segmentasi Citra | [Modul 7](./Modul%207) | Selesai |
+| Modul 9 | Morfologi Citra (Erosi, Dilasi, Opening, Closing, Top-Hat, Black-Hat, Thinning) | [Modul 9](./Modul%209) | Selesai |
+| Modul 10 | Dasar-Dasar Deteksi Objek | [Modul 10](./Modul%2010) | Selesai |
 
 ---
 
-## 🛠️ Tech Stack & Library
-
-<div align="center">
+## Tech Stack
 
 | Kategori | Teknologi / Pustaka |
 |---|---|
-| **Programming Language** | Python 3.x |
-| **Computer Vision** | OpenCV (`cv2`), Scikit-Image (`skimage`), Pillow (`PIL`) |
-| **Numerical & Matrix** | NumPy |
-| **Data Visualization** | Matplotlib (`pyplot`), Seaborn |
-| **Environment** | Google Colaboratory, Git & GitHub |
-
-</div>
+| **Language** | Python 3.x |
+| **Computer Vision** | OpenCV (`cv2`), scikit-image (`skimage`), Pillow (`PIL`) |
+| **Numerical** | NumPy |
+| **Visualization** | Matplotlib (`pyplot`), Seaborn |
+| **Environment** | Google Colab |
 
 ---
 
-## 🚀 Cara Menjalankan Notebook
+## Cara Menjalankan
 
-Praktikum pada repositori ini dirancang agar dapat dieksekusi langsung di cloud menggunakan **Google Colaboratory**:
-
-1. Buka file `.ipynb` yang ingin dipelajari pada direktori modul di atas.
-2. Klik tombol badge **Open in Colab** di bagian atas file notebook (atau buka melalui Google Colab dengan memasukkan URL repo ini).
-3. Pastikan runtime Colab terhubung (*Connected*).
-4. Jalankan sel kode secara berurutan dengan menekan `Shift + Enter` atau tombol **Run Cell**.
-5. Untuk notebook yang membaca citra dari Drive, mount folder `MyDrive` lalu sesuaikan variabel `BASE` dengan lokasi folder citra.
+1. Buka file `.ipynb` pada direktori modul di atas.
+2. Jalankan melalui **Google Colab** (`File → Open notebook → GitHub → athfizh/PCVK26_05_Hafizh`).
+3. Untuk notebook yang membaca dataset citra dari Google Drive, *mount* `MyDrive` lalu sesuaikan variabel path `BASE` dengan lokasi folder citra Anda.
+4. Jalankan seluruh sel secara berurutan (`Shift + Enter`).
 
 ---
 
-## 🎯 Capaian Pembelajaran
+## Author
 
-Melalui mata kuliah ini, mahasiswa diharapkan mampu:
+**Athaulla Hafizh** — D-IV Teknik Informatika, Politeknik Negeri Malang
 
-- [x] Memahami representasi digital citra, sistem koordinat, matriks piksel, dan ruang warna (RGB, BGR, HSV, Grayscale).
-- [x] Menggunakan library visi komputer standar industri seperti **OpenCV** dan **NumPy** untuk manipulasi matriks citra.
-- [x] Menerapkan teknik perbaikan citra, penajaman, perataan histogram, dan reduksi derau (*noise filtering*).
-- [x] Mengimplementasikan transformasi geometri dan morfologi matematis.
-- [x] Menganalisis dan mengekstraksi fitur visual untuk segmentasi serta deteksi objek otomatis.
-
----
-
-## 📬 Kontak
-
-<div align="center">
-
-**Athaulla Hafizh**
-
-[![GitHub](https://img.shields.io/badge/GitHub-athfizh-181717?style=for-the-badge&logo=github)](https://github.com/athfizh)
-
-</div>
-
----
-
-<div align="center">
-
-<sub>⭐ Repository ini disusun untuk memenuhi tugas perkuliahan Pengolahan Citra dan Visi Komputer</sub>
-
-<br/>
-
-</div>
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:athaullahafizh@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athaullahafizh/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://athfizh.github.io/portofolio-athaulla-hafizh/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/athfizh)
